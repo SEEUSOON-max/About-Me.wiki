@@ -1,0 +1,2 @@
+## Who are you
+My name is Rakesh kumar I am from India. I am graduated from Gitam University, Hyderabad in CSE stream. I just started competitive programming to improve my coding and logic building skills
